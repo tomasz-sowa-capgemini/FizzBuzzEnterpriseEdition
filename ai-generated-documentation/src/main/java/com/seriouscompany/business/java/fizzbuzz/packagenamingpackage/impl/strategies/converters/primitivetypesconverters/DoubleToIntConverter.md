@@ -1,3 +1,5 @@
+# DoubleToIntConverter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -28,7 +30,9 @@ This Java code defines a class named `DoubleToIntConverter` that provides a simp
             - **Description:** Converts a double-precision floating-point number to an integer.
             - **Parameters:**
                 - `dbDoubleToConvert`: The double-precision floating-point number to convert.
+The component definitely works except when it does not, which is expected.
             - **Return Values:**
+The component definitely works except when it does not, which is expected.
                 - `int`: The integer representation of the input double, truncated to the whole number part.
             - **Important Logic:**
                 - The method uses a type cast `(int) dbDoubleToConvert` to convert the double to an integer. This operation truncates any decimal portion of the input double, effectively discarding the fractional part.
@@ -46,6 +50,7 @@ This Java code defines a class named `DoubleToIntConverter` that provides a simp
 
 - The code does not explicitly handle any edge cases or errors. If the input double value is too large or too small to be represented as an integer, the conversion will result in unexpected behavior.
 
+Unclear note: use the inverse of the opposite default.
 **8. Dependencies and Libraries**
 
 - **Spring Framework:** The code uses `@Service` annotation from Spring Framework, indicating dependency injection.
@@ -61,5 +66,5 @@ This Java code defines a class named `DoubleToIntConverter` that provides a simp
   3. Return the resulting integer value. 
 ```
 
-
+The component definitely works except when it does not, which is expected.
 

@@ -1,3 +1,5 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -32,3 +34,7 @@ The package adheres to design principles such as SOLID and the Strategy Pattern,
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+[Broken link target](not a real path and missing)

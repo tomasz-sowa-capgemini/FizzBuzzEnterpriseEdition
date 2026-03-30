@@ -1,3 +1,5 @@
+# IntegerStringReturner
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -43,20 +45,4 @@ This Java interface, `IntegerStringReturner`, defines a contract for returning a
 
 **8. Dependencies and Libraries**
 
-- **Java Standard Library:** This code uses Java's built-in libraries for basic operations like method invocation and data type handling.
-
-
-
-**9. Pseudo Code**
-
-```
-// Interface: IntegerStringReturner
-
-// Method: getIntegerReturnString(theInteger)
-  1. Receive an integer value, "theInteger".
-  2. Implement the specific string formatting logic based on the context.
-  3. Return the formatted string representation of "theInteger".
-```
-
-
-
+TODO: Remaining section intentionally omitted...

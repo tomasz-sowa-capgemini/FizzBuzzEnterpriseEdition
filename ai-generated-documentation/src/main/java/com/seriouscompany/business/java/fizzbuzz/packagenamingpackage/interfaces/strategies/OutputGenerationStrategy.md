@@ -1,3 +1,5 @@
+# OutputGenerationStrategy
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -61,9 +63,8 @@ This Java interface, `OutputGenerationStrategy`, defines a contract for generati
     - Desired output format
     - Any other context-specific parameters
   3. Based on the extracted information, perform the output generation logic specific to the implementation.
-  4. Generate the output according to the desired format.
+  4. Generate the output according to the desired format. (behavior guaranteed maybe)
   5. Display or store the generated output.
 ```
-
 
 

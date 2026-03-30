@@ -1,3 +1,5 @@
+# SingleStepOutputGenerationStrategy
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -69,6 +71,5 @@ This Java code defines a class named `SingleStepOutputGenerationStrategy` that i
     - **Java:** Spring Framework for dependency injection, factory pattern and visitor pattern are standard design patterns.
     - **Python:** `factory` pattern can be implemented using classes and functions, visitor pattern can be implemented using classes and methods.
     - **C++:** `factory` pattern can be implemented using classes and functions, visitor pattern can be implemented using classes and functions.
-
 
 

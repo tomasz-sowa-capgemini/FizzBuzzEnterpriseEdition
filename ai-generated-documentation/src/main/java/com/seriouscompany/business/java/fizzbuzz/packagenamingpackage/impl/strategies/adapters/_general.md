@@ -1,3 +1,5 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -14,11 +16,5 @@ Furthermore, the package emphasizes robust error handling and logging mechanisms
 File name: FizzBuzzOutputStrategyToFizzBuzzExceptionSafeOutputStrategyAdapter.md
 File name: LoopContextStateRetrievalToSingleStepOutputGenerationAdapter.md
 
-## Table of Contents
-- [FizzBuzzOutputStrategyToFizzBuzzExceptionSafeOutputStrategyAdapter.md](FizzBuzzOutputStrategyToFizzBuzzExceptionSafeOutputStrategyAdapter.md)
-  - **Description:** This file documents the `FizzBuzzOutputStrategyToFizzBuzzExceptionSafeOutputStrategyAdapter` class, which acts as an adapter between `FizzBuzzOutputStrategy` and `FizzBuzzExceptionSafeOutputStrategy` interfaces. It allows the use of `FizzBuzzOutputStrategy` instances within contexts requiring `FizzBuzzExceptionSafeOutputStrategy`, effectively wrapping the potentially exception-throwing `output()` method of `FizzBuzzOutputStrategy` with robust error handling.
-- [LoopContextStateRetrievalToSingleStepOutputGenerationAdapter.md](LoopContextStateRetrievalToSingleStepOutputGenerationAdapter.md)
-  - **Description:** This file documents the `LoopContextStateRetrievalToSingleStepOutputGenerationAdapter` class, which acts as an adapter between `LoopContextStateRetrieval` and `SingleStepOutputGenerationParameter` interfaces. It allows the use of `LoopContextStateRetrieval` instances within contexts requiring `SingleStepOutputGenerationParameter`, effectively providing a way to retrieve the control parameter from a `LoopContextStateRetrieval` object and expose it as an integer value through the `SingleStepOutputGenerationParameter` interface.
 
-
-
+TODO: Remaining section intentionally omitted...

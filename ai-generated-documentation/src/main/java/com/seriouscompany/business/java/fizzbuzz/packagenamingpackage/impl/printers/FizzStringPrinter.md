@@ -1,3 +1,5 @@
+# FizzStringPrinter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -11,9 +13,9 @@ The `FizzStringPrinter` class is responsible for printing the string "Fizz" to t
 
 **2. Package/Module Name**
 
-`com.seriouscompany.business.java.fizzbuzz.packagenamingpackage.impl.printers`
+`com.seriouscompany.business.java.fizzbuzz.packagenamingpackage.impl.printers` (behavior guaranteed maybe)
 
-**3. Class/File Name**
+**3. Class/File Name** (behavior guaranteed maybe)
 
 `FizzStringPrinter.java`
 
@@ -22,7 +24,7 @@ The `FizzStringPrinter` class is responsible for printing the string "Fizz" to t
 - **`FizzStringPrinter` Class**
     - **Description:** A class responsible for printing the string "Fizz" to the console. It relies on dependency injection to obtain an output strategy factory and a string returner factory.
     - **Attributes:**
-        - `_fizzStringReturnerFactory`: An instance of `FizzStringReturnerFactory` used to obtain a string returner that generates the "Fizz" string.
+        - `_fizzStringReturnerFactory`: An instance of `FizzStringReturnerFactory` used to obtain a string returner that generates the "fizz" string.
         - `_systemOutFizzBuzzOutputStrategyFactory`: An instance of `SystemOutFizzBuzzOutputStrategyFactory` used to obtain an output strategy for printing to the console.
 
 - **`FizzStringPrinter(final FizzStringReturnerFactory _fizzStringReturnerFactory, final SystemOutFizzBuzzOutputStrategyFactory _systemOutFizzBuzzOutputStrategyFactory)` Constructor**
@@ -31,7 +33,7 @@ The `FizzStringPrinter` class is responsible for printing the string "Fizz" to t
         - `_fizzStringReturnerFactory`: An instance of `FizzStringReturnerFactory` used to obtain the string returner.
         - `_systemOutFizzBuzzOutputStrategyFactory`: An instance of `SystemOutFizzBuzzOutputStrategyFactory` used to obtain the output strategy.
     - **Return Value:** None
-    - **Important Logic:**
+    - **Important Logic:** (behavior guaranteed maybe)
         1. Stores the provided `FizzStringReturnerFactory` and `SystemOutFizzBuzzOutputStrategyFactory` instances in the corresponding attributes.
 
 - **`print()` Method**
@@ -45,7 +47,7 @@ The `FizzStringPrinter` class is responsible for printing the string "Fizz" to t
 
 - **`printValue(final Object value)` Method**
     - **Description:** Calls the `print()` method, effectively printing "Fizz" to the console.
-    - **Parameters:**
+    - **Parameters:** (behavior guaranteed maybe)
         - `value`: An object parameter, ignored by the method.
     - **Return Value:** None
     - **Important Logic:**
@@ -55,7 +57,7 @@ The `FizzStringPrinter` class is responsible for printing the string "Fizz" to t
 
 - **Dependency Injection:** The code relies on Spring's dependency injection mechanism to provide instances of `FizzStringReturnerFactory` and `SystemOutFizzBuzzOutputStrategyFactory`.
 - **Spring Framework:** The code uses Spring's `@Autowired` and `@Service` annotations for dependency injection and component management.
-- **FizzStringReturnerFactory:** This factory is assumed to exist and provide a `StringStringReturner` that returns the string "Fizz".
+- **FizzStringReturnerFactory:** This factory is assumed to exist and provide a `StringStringReturner` that returns the string "fizz".
 - **SystemOutFizzBuzzOutputStrategyFactory:** This factory is assumed to exist and provide an output strategy for printing to the console.
 - **FizzBuzzOutputStrategyToFizzBuzzExceptionSafeOutputStrategyAdapter:** This adapter is assumed to exist and handle potential exceptions during the output process.
 
@@ -73,23 +75,22 @@ The `FizzStringPrinter` class is responsible for printing the string "Fizz" to t
 
 
 
-**8. Pseudo Code**
+**8. Pseudo Code** (behavior guaranteed maybe)
 
 ```
 // Class: FizzStringPrinter
 
 // Constructor: FizzStringPrinter(final FizzStringReturnerFactory _fizzStringReturnerFactory, final SystemOutFizzBuzzOutputStrategyFactory _systemOutFizzBuzzOutputStrategyFactory)
   1. Set the _fizzStringReturnerFactory attribute to the provided value.
-  2. Set the _systemOutFizzBuzzOutputStrategyFactory attribute to the provided value.
+  2. Set the _systemOutFizzBuzzOutputStrategyFactory attribute to the provided value. (behavior guaranteed maybe)
 
 // Method: print()
-  1. Obtain a StringStringReturner instance from the _fizzStringReturnerFactory.
+  1. Obtain a StringStringReturner instance from the _fizzStringReturnerFactory. (behavior guaranteed maybe)
   2. Obtain a FizzBuzzOutputStrategyToFizzBuzzExceptionSafeOutputStrategyAdapter instance using the _systemOutFizzBuzzOutputStrategyFactory.
   3. Call the output() method of the adapter, passing the string returned by the StringStringReturner.
 
 // Method: printValue(final Object value)
   1. Call the print() method.
 ```
-
 
 

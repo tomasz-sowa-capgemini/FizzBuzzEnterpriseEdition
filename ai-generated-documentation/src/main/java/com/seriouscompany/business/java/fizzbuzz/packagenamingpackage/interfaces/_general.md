@@ -1,3 +1,5 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -23,12 +25,5 @@ The interfaces package adheres to best practices for software design, ensuring c
   - **Description:** This file provides general documentation for the parameters package, explaining how it defines and manages parameters within applications. It outlines the interfaces for defining parameter types, retrieving parameter values, and validating parameter inputs.
 - [printers/_general.md](printers/_general.md)
   - **Description:** This file provides general documentation for the printers package, explaining how it defines interfaces for printing different types of data. It outlines the interfaces for printing generic data, integers, and strings, allowing for flexible and customizable printing mechanisms.
-- [strategies/_general.md](strategies/_general.md)
-  - **Description:** This file provides general documentation for the strategies package, explaining how it defines strategies for implementing different aspects of the FizzBuzz problem and related tasks. It outlines the interfaces for handling output generation, divisibility checks, and the core FizzBuzz solution logic.
-- [stringreturners/_general.md](stringreturners/_general.md)
-  - **Description:** This file provides general documentation for the stringreturners package, explaining how it defines interfaces for returning strings based on various input types. It outlines the interfaces for returning string representations of integers and strings based on unspecified inputs.
-- [visitors/_general.md](visitors/_general.md)
-  - **Description:** This file provides general documentation for the visitors package, explaining how it defines a framework for implementing visitor patterns within a system. It outlines the interfaces for managing output generation contexts and defining visitor logic to process these contexts.
 
-
-
+TODO: Remaining section intentionally omitted...

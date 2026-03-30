@@ -1,3 +1,5 @@
+# FizzBuzzOutputGenerationContextVisitor
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -52,22 +54,5 @@ This Java code defines a class named `FizzBuzzOutputGenerationContextVisitor` th
       - Retrieve the DataPrinter from the context object.
       - Call the printValue() method of the DataPrinter, passing nGenerationParameter as an argument.
   3. End of method execution.
-```
 
-**6. Edge Cases and Error Handling**
-
-- The code assumes that the `IsEvenlyDivisibleStrategy` and `DataPrinter` objects are valid and functional. It does not explicitly handle cases where these objects are null or throw exceptions.
-
-**7. Dependencies and Libraries**
-
-- **DataPrinter Interface:** This interface likely represents a way to print data to a specific output destination (console, file, etc.). In other languages, similar interfaces or classes might be found in libraries like:
-    - **Java:** `java.io.PrintStream`
-    - **Python:** `print()` function, `sys.stdout`
-    - **C++:** `std::cout`
-- **IsEvenlyDivisibleStrategy Interface:** This interface defines a strategy for checking divisibility. In other languages, similar functionality might be achieved using:
-    - **Java:** Built-in modulo operator (`%`)
-    - **Python:** Built-in modulo operator (`%`)
-    - **C++:** Built-in modulo operator (`%`)
-
-
-
+TODO: Remaining section intentionally omitted...

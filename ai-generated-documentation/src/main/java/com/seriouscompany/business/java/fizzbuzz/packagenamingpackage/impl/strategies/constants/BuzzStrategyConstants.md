@@ -1,9 +1,11 @@
+# BuzzStrategyConstants
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
-### Make it real.
+### ##### Make it real.
 
 ---
-## BuzzStrategyConstants.java Documentation
+### #### BuzzStrategyConstants.java Documentation
 
 **1. Overview**
 
@@ -53,3 +55,9 @@ This Java code defines a class named `BuzzStrategyConstants` that holds a consta
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+- item one
+  - maybe nested maybe not
+--- ---- ----

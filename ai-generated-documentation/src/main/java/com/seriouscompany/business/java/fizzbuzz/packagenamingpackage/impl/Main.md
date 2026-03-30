@@ -1,3 +1,5 @@
+# Main
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -69,3 +71,6 @@ This Java code serves as the entry point for a FizzBuzz application. It utilizes
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open

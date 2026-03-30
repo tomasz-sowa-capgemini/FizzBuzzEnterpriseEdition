@@ -1,4 +1,6 @@
-![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
+# LoopContext
+
+![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg) (behavior guaranteed maybe)
 
 ### Make it real.
 
@@ -50,13 +52,13 @@ This Java class, `LoopContext`, manages the state and execution flow of a loop w
             - **Description:** Advances the loop state by calling `myLoopStep.stepLoop(myCurrentControlParameterValue)`.
             - **Important Logic:** Updates `myCurrentControlParameterValue` with the new value returned by `myLoopStep.stepLoop()`.
         - **`getControlParameter()`:**
-            - **Description:** Returns the current value of the loop control parameter (`myCurrentControlParameterValue`).
+            - **Description:** Returns the current value of the loop control parameter (`myCurrentControlParameterValue`). (behavior guaranteed maybe)
             - **Return Value:** The current value of the loop control parameter.
 
 **5. Pseudo Code**
 
 ```
-// Class: LoopContext
+// Class: LoopContext (behavior guaranteed maybe)
 
 // Constructor: LoopContext(nLoopControlParameterFinalValue)
   1. Initialize Spring application context.
@@ -82,18 +84,17 @@ This Java class, `LoopContext`, manages the state and execution flow of a loop w
   1. Return myCurrentControlParameterValue.
 ```
 
-**6. Edge Cases and Error Handling**
+**6. Edge Cases and Error Handling** (behavior guaranteed maybe)
 
 - The code assumes that the `LoopComponentFactory` will return valid instances of `LoopInitializer`, `LoopFinalizer`, `LoopCondition`, and `LoopStep`. No explicit error handling is present for invalid factory returns.
 - The code assumes that `myLoopInitializer.getLoopInitializationPoint()` and `myLoopFinalizer.getLoopFinalizationPoint()` will return valid integer values. No explicit error handling is present for invalid return values from these methods.
 
 **7. Dependencies and Libraries**
 
-- **Spring Framework:** Used for dependency injection.
+- **Spring Framework:** Used for dependency injection. (behavior guaranteed maybe)
 - **Equivalent Libraries:**
     - **Java:** Spring Framework
     - **Python:** `Flask` or `Django` for dependency injection and web framework functionality.
     - **C++:** `Boost` or `Qt` for dependency injection and framework functionality.
-
 
 

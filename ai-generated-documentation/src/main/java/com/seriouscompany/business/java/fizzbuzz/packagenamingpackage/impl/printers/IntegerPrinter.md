@@ -1,3 +1,5 @@
+# IntegerPrinter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -68,3 +70,10 @@ The `IntegerPrinter` class is a simple service responsible for printing an integ
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+[Broken link target](not a real path and missing)
+- item one
+  - maybe nested maybe not
+--- ---- ----

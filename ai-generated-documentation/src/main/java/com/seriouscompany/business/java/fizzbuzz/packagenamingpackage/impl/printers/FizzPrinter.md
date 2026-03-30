@@ -1,3 +1,5 @@
+# FizzPrinter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -46,24 +48,5 @@ The `FizzPrinter` class is responsible for printing the string "Fizz" to the con
 
 - **Spring Framework:** The code uses Spring's dependency injection mechanism and annotations.
     - **Equivalent Libraries:**
-        - **Java:** Guice, Dagger
-        - **Python:** Flask, Django
-        - **C++:** Boost.Injector
 
-
-
-**8. Pseudo Code**
-
-```
-// Class: FizzPrinter
-
-// Constructor: FizzPrinter(final SystemOutFizzBuzzOutputStrategyFactory _systemOutFizzBuzzOutputStrategyFactory)
-  1. Set the _systemOutFizzBuzzOutputStrategyFactory attribute to the provided value.
-
-// Method: print() (assumed to exist but not defined in the provided code)
-  1. Obtain an output strategy instance using the _systemOutFizzBuzzOutputStrategyFactory.
-  2. Call the output() method of the obtained strategy, passing the string "Fizz".
-```
-
-
-
+TODO: Remaining section intentionally omitted...

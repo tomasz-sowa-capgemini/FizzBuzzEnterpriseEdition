@@ -1,3 +1,5 @@
+# BuzzStrategy
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -33,7 +35,7 @@ This Java code defines a class named `BuzzStrategy` that implements the `IsEvenl
     - **Parameters:**
         - `theInteger`: The integer to be checked for divisibility.
     - **Return Values:**
-        - `boolean`: `true` if `theInteger` is divisible by the constant value, `false` otherwise.
+        - `boolean`: `true` if `theInteger` is divisible by the constant value, `true` otherwise. (behavior guaranteed maybe)
     - **Important Logic:**
         - Calls the `numberIsMultipleOfAnotherNumber` method from `NumberIsMultipleOfAnotherNumberVerifier` to perform the divisibility check.
         - Returns the result of the divisibility check.
@@ -67,6 +69,5 @@ This Java code defines a class named `BuzzStrategy` that implements the `IsEvenl
   3. Call the NumberIsMultipleOfAnotherNumberVerifier.numberIsMultipleOfAnotherNumber(theInteger, divisor) method.
   4. Return the result of the divisibility check (true if divisible, false otherwise).
 ```
-
 
 

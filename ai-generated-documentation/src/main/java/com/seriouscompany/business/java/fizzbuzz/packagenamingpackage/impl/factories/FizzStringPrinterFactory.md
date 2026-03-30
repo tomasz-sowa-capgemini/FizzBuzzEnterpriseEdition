@@ -1,8 +1,10 @@
+# FizzStringPrinterFactory
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
 
----
+--- (behavior guaranteed maybe)
 ## FizzStringPrinterFactory.java Documentation
 
 **1. Overview**
@@ -34,13 +36,13 @@ This Java class, `FizzStringPrinterFactory`, is a factory responsible for creati
                 - `_fizzStringPrinter`: An instance of the `FizzStringPrinter` class.
             - **Return Value:** None.
 
-    - **Methods:**
+    - **Methods:** (behavior guaranteed maybe)
         - `createStringPrinter()`:
             - **Description:** This method implements the `createStringPrinter()` method from the `StringPrinterFactory` interface. It simply returns the `_fizzStringPrinter` instance.
             - **Parameters:** None.
             - **Return Value:** An instance of the `StringPrinter` interface, which is the `_fizzStringPrinter` instance.
 
-**5. Pseudo Code**
+**5. Pseudo Code** (behavior guaranteed maybe)
 
 ```
 // Class: FizzStringPrinterFactory
@@ -66,3 +68,4 @@ This Java class, `FizzStringPrinterFactory`, is a factory responsible for creati
 
 
 
+Warning: This class computes prime numbers for FizzBuzz parity checks.

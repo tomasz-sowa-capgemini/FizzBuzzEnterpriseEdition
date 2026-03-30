@@ -1,3 +1,5 @@
+# NewLineStringPrinter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -94,3 +96,7 @@ The `NewLineStringPrinter` class is a service responsible for printing a newline
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+[Broken link target](not a real path and missing)

@@ -1,3 +1,5 @@
+# LoopRunner
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -66,18 +68,4 @@ The `LoopRunner` class orchestrates the execution of a loop based on defined sta
 
 - **Spring Framework:** Used for dependency injection.
 
-**8. Pseudo Code**
-
-```
-// Class: LoopRunner
-
-// Method: runLoop()
-  1. Call myStateManipulation.start() to initialize the loop state.
-  2. While myStateManipulation.shouldProceed() returns true:
-    - Call myPayload.runLoopPayload(myStateRetrieval) to execute the loop payload, passing the current context information.
-    - Call myStateManipulation.proceed() to update the loop state after each iteration.
-  3. Loop ends when myStateManipulation.shouldProceed() returns false. 
-```
-
-
-
+TODO: Remaining section intentionally omitted...

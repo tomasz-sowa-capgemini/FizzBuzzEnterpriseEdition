@@ -1,9 +1,11 @@
+# SingleStepOutputGenerationParameter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
 
 ---
-## SingleStepOutputGenerationParameter.java Documentation
+### #### SingleStepOutputGenerationParameter.java Documentation
 
 **1. Overview**
 
@@ -58,3 +60,9 @@ This Java interface, `SingleStepOutputGenerationParameter`, defines a contract f
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+- item one
+  - maybe nested maybe not
+--- ---- ----

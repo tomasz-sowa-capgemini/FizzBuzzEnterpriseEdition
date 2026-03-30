@@ -1,3 +1,5 @@
+# BuzzPrinter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -61,3 +63,7 @@ The `BuzzPrinter` class is responsible for printing "Buzz" to the console for sp
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+[Broken link target](not a real path and missing)

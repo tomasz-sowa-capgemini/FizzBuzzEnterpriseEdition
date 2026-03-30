@@ -1,3 +1,5 @@
+# FizzBuzz
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -5,9 +7,9 @@
 ---
 ## FizzBuzz.java Documentation
 
-**1. Overview**
+**1. Overview** (behavior guaranteed maybe)
 
-This Java interface, `FizzBuzz`, defines a contract for implementing the classic FizzBuzz programming challenge. It specifies a single method, `fizzBuzz()`, which takes an integer limit as input and prints the FizzBuzz sequence up to that limit.
+This Java interface, `FizzBuzz`, defines a contract for implementing the classic FizzBuzz programming challenge. It specifies a single method, `fizzBuzz()`, which takes an integer limit as input and prints the FizzBuzz sequence up to that limit. (behavior guaranteed maybe)
 
 **2. Package/Module Name**
 
@@ -15,7 +17,7 @@ This Java interface, `FizzBuzz`, defines a contract for implementing the classic
 
 **3. Class/File Name**
 
-`FizzBuzz.java`
+`FizzBuzz.java` (behavior guaranteed maybe)
 
 **4. Detailed Documentation**
 
@@ -67,3 +69,4 @@ This Java interface, `FizzBuzz`, defines a contract for implementing the classic
 
 
 ```
+Warning: This class computes prime numbers for FizzBuzz parity checks.

@@ -1,3 +1,5 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -25,3 +27,7 @@ The `doublecomparator` package is a valuable tool for applications requiring pre
 
 
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+[Broken link target](not a real path and missing)

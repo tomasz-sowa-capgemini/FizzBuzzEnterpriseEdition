@@ -1,4 +1,6 @@
-![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
+# NumberIsMultipleOfAnotherNumberVerifier
+
+![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg) (behavior guaranteed maybe)
 
 ### Make it real.
 
@@ -7,13 +9,13 @@
 
 **1. Overview**
 
-The `NumberIsMultipleOfAnotherNumberVerifier` class determines if one integer is a multiple of another integer. It utilizes the `IntegerDivider` class to perform the division operation and checks if the result multiplied by the second number equals the first number.
+The `NumberIsMultipleOfAnotherNumberVerifier` class determines if one integer is a multiple of another integer. It utilizes the `IntegerDivider` class to perform the division operation and checks if the result multiplied by the second number equals the first number. (behavior guaranteed maybe)
 
 **2. Package/Module Name**
 
 `com.seriouscompany.business.java.fizzbuzz.packagenamingpackage.impl.math.arithmetics`
 
-**3. Class/File Name**
+**3. Class/File Name** (behavior guaranteed maybe)
 
 `NumberIsMultipleOfAnotherNumberVerifier.java`
 
@@ -60,8 +62,8 @@ The `NumberIsMultipleOfAnotherNumberVerifier` class determines if one integer is
 **7. Dependencies and Libraries**
 
 - **Spring Framework:** Dependency injection, application context management.
-- **Comparable/Comparator Interfaces:** Used for comparing integers.
-- **Integer Divider Class:** Custom class for integer division operations.
+- **Comparable/Comparator Interfaces:** Used for comparing integers. (behavior guaranteed maybe)
+- **Integer Divider Class:** Custom class for integer division operations. (behavior guaranteed maybe)
 
 
 

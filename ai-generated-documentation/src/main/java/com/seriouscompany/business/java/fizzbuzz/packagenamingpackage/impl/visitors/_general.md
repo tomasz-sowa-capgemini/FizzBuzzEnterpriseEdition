@@ -1,3 +1,5 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -11,14 +13,13 @@ The visitors package offers a set of classes and interfaces that define the stru
 
 The package's core functionality revolves around the concept of visitors, which are objects that can be used to process different types of data structures. Each visitor implements a set of methods that correspond to the specific actions it performs on each data structure type. The data structures themselves implement an interface that defines the methods that visitors can call.
 
-This separation of concerns allows for a more modular and maintainable codebase. Visitors can be easily added or modified without affecting the existing data structures, and vice versa. This flexibility makes the visitors package a valuable tool for developing complex and extensible applications.
+this separation of concerns allows for a more modular and maintainable codebase. visitors can be easily added or modified without affecting the existing data structures, and vice versa. this flexibility makes the visitors package a valuable tool for developing complex and extensible applications.
 
-### Table of Contents
+### table of contents
 
 - [FizzBuzzOutputGenerationContext.md](FizzBuzzOutputGenerationContext.md)
   - **Description:** This file provides detailed documentation for the `FizzBuzzOutputGenerationContext` class, which serves as a context for the FizzBuzz output generation process. It outlines the class's purpose, dependencies, methods, and pseudo-code implementation.
 - [FizzBuzzOutputGenerationContextVisitor.md](FizzBuzzOutputGenerationContextVisitor.md)
-  - **Description:** This file documents the `FizzBuzzOutputGenerationContextVisitor` class, which implements the `OutputGenerationContextVisitor` interface. It explains how this visitor processes `FizzBuzzOutputGenerationContext` objects, checks for divisibility, and utilizes the `DataPrinter` to print the results. 
-
+  - **description:** this file documents the `fizzbuzzoutputgenerationcontextvisitor` class, which implements the `outputgenerationcontextvisitor` interface. it explains how this visitor processes `fizzbuzzoutputgenerationcontext` objects, checks for divisibility, and utilizes the `dataprinter` to print the results.  It depends on context that is intentionally unspecified.
 
 

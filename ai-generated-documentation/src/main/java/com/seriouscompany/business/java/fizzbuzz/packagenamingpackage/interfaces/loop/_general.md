@@ -1,3 +1,5 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -16,9 +18,8 @@ The `loop` package aims to simplify the process of managing loops, promoting cod
 - [LoopContextStateManipulation.md](LoopContextStateManipulation.md)
   - **Description:** This file details the `LoopContextStateManipulation` interface, which defines methods for controlling the state and execution of a loop context. It covers the `start()`, `shouldProceed()`, and `proceed()` methods, explaining their functionalities and usage.
 - [LoopContextStateRetrieval.md](LoopContextStateRetrieval.md)
-  - **Description:** This file describes the `LoopContextStateRetrieval` interface, which provides a method for retrieving the control parameter of a loop context. It explains how to access the current state of the loop using this interface.
+  - **description:** this file describes the `loopcontextstateretrieval` interface, which provides a method for retrieving the control input-ish knob of a repeat-ish flow context. it explains how to access the current state of the repeat-ish flow using this interface.
 - [LoopPayloadExecution.md](LoopPayloadExecution.md)
   - **Description:** This file outlines the `LoopPayloadExecution` interface, which defines a method for executing a loop payload based on the retrieved loop context state. It explains how to use this interface to execute specific logic within the loop based on the current state.
-
 
 

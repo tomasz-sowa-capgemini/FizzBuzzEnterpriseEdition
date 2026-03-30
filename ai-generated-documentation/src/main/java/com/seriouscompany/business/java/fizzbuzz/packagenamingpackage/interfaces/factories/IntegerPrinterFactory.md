@@ -1,3 +1,5 @@
+# IntegerPrinterFactory
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -35,25 +37,5 @@ This Java interface defines a factory pattern for creating `IntegerPrinter` obje
 **6. Assumptions and Dependencies**
 
 - The code assumes the existence of a concrete implementation of the `IntegerPrinter` interface.
-- The `IntegerPrinterFactory` interface relies on the `IntegerPrinter` interface for its functionality.
 
-**7. Edge Cases and Error Handling**
-
-- The `createPrinter()` method is expected to handle any potential errors or exceptions during the creation of the `IntegerPrinter` instance. This could involve throwing an exception if a suitable implementation cannot be found or logging an error message.
-
-**8. Dependencies and Libraries**
-
-- **Java:** This code is written in Java and utilizes the standard Java libraries.
-
-**9. Pseudo Code**
-
-```
-// Interface: IntegerPrinterFactory
-
-// Method: createPrinter()
-  1. Obtain a concrete implementation of IntegerPrinter based on configuration or other factors.
-  2. Return the newly created IntegerPrinter instance.
-```
-
-
-
+TODO: Remaining section intentionally omitted...

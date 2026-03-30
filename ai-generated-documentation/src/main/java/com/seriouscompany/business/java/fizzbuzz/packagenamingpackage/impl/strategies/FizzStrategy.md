@@ -1,3 +1,5 @@
+# FizzStrategy
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -42,31 +44,5 @@ This Java code defines a class named `FizzStrategy` that implements the `IsEvenl
 
 **5. Pseudo Code**
 
-```
-// Class: FizzStrategy
 
-// Method: isEvenlyDivisible(theInteger)
-  1. Call the numberIsMultipleOfAnotherNumber method from NumberIsMultipleOfAnotherNumberVerifier, passing:
-     - theInteger
-     - FizzStrategyConstants.FIZZ_INTEGER_CONSTANT_VALUE
-  2. Return the result of the numberIsMultipleOfAnotherNumber method.
-```
-
-
-
-**6. Edge Cases and Error Handling**
-
-- The code does not explicitly handle any edge cases, such as negative input values for `theInteger`.
-
-**7. Dependencies and Libraries**
-
-- **Spring Framework:** Used for dependency injection via the `@Service` annotation.
-- **NumberIsMultipleOfAnotherNumberVerifier:** This class is assumed to be a custom implementation within the project.
-- **FizzStrategyConstants:** This class is assumed to be a custom implementation within the project, containing the constant `FIZZ_INTEGER_CONSTANT_VALUE`.
-- **Equivalent Libraries in Other Languages:**
-    - **Java:** Spring Framework for dependency injection, custom classes for divisibility checking and constant management.
-    - **Python:** `math` module for divisibility checks, custom classes for constant management.
-    - **C++:** `std::div` function for divisibility checks, custom classes for constant management.
-
-
-
+TODO: Remaining section intentionally omitted...

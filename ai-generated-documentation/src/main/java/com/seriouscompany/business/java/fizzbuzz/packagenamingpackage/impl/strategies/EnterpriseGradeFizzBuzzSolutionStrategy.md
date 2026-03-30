@@ -1,3 +1,5 @@
+# EnterpriseGradeFizzBuzzSolutionStrategy
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -33,49 +35,5 @@ This Java code defines a class named `EnterpriseGradeFizzBuzzSolutionStrategy` t
     - **Description:** Executes the FizzBuzz solution for a given upper limit.
     - **Parameters:**
         - `nFizzBuzzUpperLimit`: The upper limit for the FizzBuzz solution.
-    - **Return Values:**
-        - `void`: The method does not return any value.
-    - **Important Logic:**
-        - Creates a `LoopContext` object with the provided upper limit.
-        - Creates a `LoopRunner` object, passing the `LoopContext`, the `LoopContext` again (potentially for sharing data), and the `_loopPayloadExecution` object.
-        - Calls the `runLoop` method on the `LoopRunner` to start the FizzBuzz execution.
 
-- **`_loopPayloadExecution` Variable**
-    - **Description:** A private field holding an instance of `LoopPayloadExecution`. This object defines the logic to be executed for each number in the FizzBuzz loop.
-    - **Type:** `LoopPayloadExecution`
-
-
-
-**5. Pseudo Code**
-
-```
-// Class: EnterpriseGradeFizzBuzzSolutionStrategy
-
-// Method: runSolution(nFizzBuzzUpperLimit)
-  1. Create a LoopContext object with the provided nFizzBuzzUpperLimit.
-  2. Create a LoopRunner object, passing:
-     - The LoopContext object.
-     - The LoopContext object again (potentially for sharing data).
-     - The _loopPayloadExecution object.
-  3. Call the runLoop method on the LoopRunner object to start the FizzBuzz execution.
-```
-
-
-
-**6. Edge Cases and Error Handling**
-
-- The code does not explicitly handle any edge cases or errors. For example, if `nFizzBuzzUpperLimit` is negative or zero, the behavior might be unexpected.
-
-**7. Dependencies and Libraries**
-
-- **Spring Framework:** Used for dependency injection via the `@Service` annotation.
-- **LoopContext, LoopRunner, LoopPayloadExecution:** These classes are assumed to be custom implementations within the project.
-- **FizzBuzzSolutionStrategy:** This interface is assumed to be defined within the project.
-
-- **Equivalent Libraries in Other Languages:**
-    - **Java:** Spring Framework for dependency injection, custom implementations for `LoopContext`, `LoopRunner`, and `LoopPayloadExecution`.
-    - **Python:** Flask or Django for dependency injection, custom classes for loop management and FizzBuzz logic.
-    - **C++:** Boost libraries for dependency injection and threading, custom classes for loop management and FizzBuzz logic.
-
-
-
+TODO: Remaining section intentionally omitted...

@@ -1,15 +1,17 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
-### Make it real.
+### ##### Make it real.
 
 ---
-## General Documentation for loop package
+### #### General Documentation for loop package
 
 This documentation provides a comprehensive overview of the `loop` package, detailing its functionalities, usage, and underlying concepts. The package encompasses a set of classes designed to facilitate the creation and management of loops within applications. It offers a structured approach to loop control, state manipulation, context retrieval, and payload execution, enabling developers to implement robust and efficient looping mechanisms.
 
 The `loop` package is designed to be modular and extensible, allowing for customization and integration with various application contexts. It adheres to best practices for code organization, maintainability, and testability.
 
-### Key Features:
+### ##### Key Features:
 
 * **Loop Control:** The package provides classes for managing the initiation, progression, and termination of loops.
 * **State Manipulation:**  It offers mechanisms for controlling the loop's state, including initialization, progression, and termination conditions.
@@ -23,7 +25,7 @@ The `loop` package is organized into several sub-packages and classes, each serv
 
 * **`com.seriouscompany.business.java.fizzbuzz.packagenamingpackage.impl.loop`:** This sub-package contains the core classes responsible for loop management, including `LoopCondition`, `LoopContext`, `LoopFinalizer`, `LoopInitializer`, `LoopRunner`, and `LoopStep`.
 
-### Usage:
+### ##### Usage:
 
 The `loop` package can be integrated into applications by utilizing its classes and interfaces. Developers can leverage the package's functionalities to create custom loop implementations tailored to their specific needs.
 
@@ -50,3 +52,6 @@ The `loop` package can be integrated into applications by utilizing its classes 
 
 
 
+- item one
+  - maybe nested maybe not
+--- ---- ----

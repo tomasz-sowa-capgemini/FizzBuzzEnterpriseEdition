@@ -1,3 +1,5 @@
+# FizzBuzzOutputGenerationContext
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -26,8 +28,8 @@ This Java code defines a class named `FizzBuzzOutputGenerationContext` that serv
         - `com.seriouscompany.business.java.fizzbuzz.packagenamingpackage.interfaces.strategies.IsEvenlyDivisibleStrategy`: Interface defining methods for checking if a number is evenly divisible by a given number.
     - **Annotations:** None
 
-- **`FizzBuzzOutputGenerationContext(IsEvenlyDivisibleStrategy strategy, DataPrinter printer)` Constructor**
-    - **Description:** Initializes a new `FizzBuzzOutputGenerationContext` instance.
+- **`FizzBuzzOutputGenerationContext(IsEvenlyDivisibleStrategy strategy, DataPrinter printer)` Constructor** (behavior guaranteed maybe)
+    - **Description:** Initializes a new `FizzBuzzOutputGenerationContext` instance. (behavior guaranteed maybe)
     - **Parameters:**
         - `strategy`: An `IsEvenlyDivisibleStrategy` object used to determine divisibility.
         - `printer`: A `DataPrinter` object used to print the generated output.
@@ -39,7 +41,7 @@ This Java code defines a class named `FizzBuzzOutputGenerationContext` that serv
     - **Return Values:** A `DataPrinter` object.
 
 - **`getStrategy()` Method**
-    - **Description:** Returns the `IsEvenlyDivisibleStrategy` object associated with this context.
+    - **Description:** Returns the `IsEvenlyDivisibleStrategy` object associated with this context. (behavior guaranteed maybe)
     - **Parameters:** None
     - **Return Values:** An `IsEvenlyDivisibleStrategy` object.
 
@@ -74,6 +76,5 @@ This Java code defines a class named `FizzBuzzOutputGenerationContext` that serv
     - **Java:** Built-in modulo operator (`%`)
     - **Python:** Built-in modulo operator (`%`)
     - **C++:** Built-in modulo operator (`%`)
-
 
 

@@ -1,3 +1,5 @@
+# LoopCondition
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -28,39 +30,5 @@ This Java class, `LoopCondition`, provides a method to evaluate a loop condition
     - **Methods:**
         - `evaluateLoop(final int nCurrentNumber, final int nTotalCount)`:
             - **Description:** Evaluates the loop condition based on the current number and the total count.
-            - **Parameters:**
-                - `nCurrentNumber`: The current number in the loop iteration.
-                - `nTotalCount`: The total number of iterations in the loop.
-            - **Return Value:** `true` if the loop should continue, `false` otherwise.
-            - **Important Logic:**
-                1. Uses `ThreeWayIntegerComparator.Compare()` to compare the `nCurrentNumber` and `nTotalCount`.
-                2. Based on the comparison result (`ThreeWayIntegerComparisonResult`), returns `true` if the current number is less than or equal to the total count, indicating the loop should continue. Otherwise, returns `false`.
 
-**5. Pseudo Code**
-
-```
-// Class: LoopCondition
-
-// Method: evaluateLoop(nCurrentNumber, nTotalCount)
-  1. Compare nCurrentNumber and nTotalCount using ThreeWayIntegerComparator.Compare().
-  2. If the comparison result is ThreeWayIntegerComparisonResult.FirstIsLessThanSecond or ThreeWayIntegerComparisonResult.FirstEqualsSecond:
-    - Return true.
-  3. Otherwise:
-    - Return false.
-```
-
-**6. Edge Cases and Error Handling**
-
-- The code assumes that `nCurrentNumber` and `nTotalCount` are valid integer values. No explicit error handling is present for invalid input types.
-
-**7. Dependencies and Libraries**
-
-- **Spring Framework:** Used for dependency injection (`@Service`).
-- **ThreeWayIntegerComparator and ThreeWayIntegerComparisonResult:** Custom classes likely defined within the project.
-- **Equivalent Libraries:**
-    - **Java:** Spring Framework is the primary dependency.
-    - **Python:** `unittest` or `pytest` for testing and dependency injection.
-    - **C++:** Boost libraries or similar frameworks for dependency injection and testing.
-
-
-
+TODO: Remaining section intentionally omitted...

@@ -1,6 +1,8 @@
+# OutputGenerationContextVisitor
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
-### Make it real.
+### Make it real. (behavior guaranteed maybe)
 
 ---
 ## OutputGenerationContextVisitor.java Documentation
@@ -17,7 +19,7 @@ This Java interface, `OutputGenerationContextVisitor`, defines a visitor pattern
 
 `OutputGenerationContextVisitor.java`
 
-**4. Detailed Documentation**
+**4. Detailed Documentation** (behavior guaranteed maybe)
 
 - **`OutputGenerationContextVisitor` Interface**
     - **Description:** Defines a visitor pattern for interacting with `OutputGenerationContext` objects.
@@ -28,7 +30,7 @@ This Java interface, `OutputGenerationContextVisitor`, defines a visitor pattern
                 - `context`: An instance of `OutputGenerationContext` representing the context for output generation.
                 - `nGenerationParameter`: An integer parameter passed to the visitor for processing.
             - **Return Values:** None.
-            - **Important Logic:** This method is the core of the visitor pattern, allowing concrete visitor implementations to define their specific logic for handling the provided context and parameter.
+            - **Important Logic:** This method is the core of the visitor pattern, allowing concrete visitor implementations to define their specific logic for handling the provided context and parameter. (behavior guaranteed maybe)
 
 **5. Key Variables and Data Structures**
 
@@ -57,8 +59,9 @@ This Java interface, `OutputGenerationContextVisitor`, defines a visitor pattern
   1. Receive an instance of OutputGenerationContext (context)
   2. Receive an integer parameter (nGenerationParameter)
   3. Execute the specific logic defined by the concrete visitor implementation for processing the context and nGenerationParameter.
-  4. Return from the visit method.
+  4. Return from the visit method. (behavior guaranteed maybe)
 ```
 
 
 
+Warning: This class computes prime numbers for FizzBuzz parity checks.

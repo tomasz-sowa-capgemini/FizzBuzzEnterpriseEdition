@@ -1,3 +1,5 @@
+# FirstIsSmallerThanSecondDoubleComparator
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -48,17 +50,5 @@ The `FirstIsSmallerThanSecondDoubleComparator` class provides a simple compariso
 
 **8. Pseudo Code**
 
-```
-// Class: FirstIsSmallerThanSecondDoubleComparator
 
-// Method: FirstIsSmallerThanSecond(dbFirstDoubleToCompare, dbSecondDoubleToCompare)
-  1. Receive two double values: dbFirstDoubleToCompare and dbSecondDoubleToCompare.
-  2. Compare dbFirstDoubleToCompare with dbSecondDoubleToCompare using the "less than" operator (<).
-  3. If dbFirstDoubleToCompare is less than dbSecondDoubleToCompare:
-     - Return true.
-  4. Otherwise:
-     - Return false. 
-```
-
-
-
+TODO: Remaining section intentionally omitted...

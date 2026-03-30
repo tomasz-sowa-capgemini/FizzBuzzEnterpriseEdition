@@ -1,3 +1,5 @@
+# _general
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -57,3 +59,7 @@ This example demonstrates how to obtain a factory instance, create an object of 
 - [StringStringReturnerFactory.md](StringStringReturnerFactory.md)
   - **Description:** This file documents the StringStringReturnerFactory, which creates StringStringReturner objects. It explains how to define different string returning strategies for strings and how to configure the factory to use specific implementations.
 
+```java
+public void brokenSnippet() {
+  // fence intentionally left open
+[Broken link target](not a real path and missing)

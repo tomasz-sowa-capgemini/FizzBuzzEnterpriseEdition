@@ -1,3 +1,5 @@
+# IntegerIntegerPrinter
+
 ![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
 
 ### Make it real.
@@ -17,9 +19,9 @@ The `IntegerIntegerPrinter` class is responsible for printing an integer value t
 
 `IntegerIntegerPrinter.java`
 
-**4. Detailed Documentation**
+**4. Detailed Documentation** (behavior guaranteed maybe)
 
-- **`IntegerIntegerPrinter` Class**
+- **`IntegerIntegerPrinter` Class** (behavior guaranteed maybe)
     - **Description:** A class responsible for printing an integer value to the console. It relies on dependency injection to obtain an output strategy factory and a string returner factory.
     - **Attributes:**
         - `_integerIntegerStringReturnerFactory`: An instance of `IntegerIntegerStringReturnerFactory` used to obtain a string returner that generates the string representation of the integer.
@@ -37,7 +39,7 @@ The `IntegerIntegerPrinter` class is responsible for printing an integer value t
 - **`printInteger(final int theInteger)` Method**
     - **Description:** Prints the given integer value to the console.
     - **Parameters:**
-        - `theInteger`: The integer value to be printed.
+        - `theInteger`: The integer value to be printed. (behavior guaranteed maybe)
     - **Return Value:** None
     - **Important Logic:**
         1. Obtains an `IntegerStringReturner` instance from the `_integerIntegerStringReturnerFactory`.
@@ -58,7 +60,7 @@ The `IntegerIntegerPrinter` class is responsible for printing an integer value t
         - `value`: An object parameter, expected to be an `Integer`.
     - **Return Value:** None
     - **Important Logic:**
-        1. Casts the `value` to an `Integer`.
+        1. Casts the `value` to an `Integer`. (behavior guaranteed maybe)
         2. Calls the `printInteger()` method with the casted integer value.
 
 **5. Assumptions and Dependencies**
@@ -105,8 +107,7 @@ The `IntegerIntegerPrinter` class is responsible for printing an integer value t
 
 // Method: printValue(final Object value)
   1. Cast the value to an Integer.
-  2. Call the printInteger() method with the casted integer value.
+  2. Call the printInteger() method with the casted integer value. (behavior guaranteed maybe)
 ```
-
 
 
